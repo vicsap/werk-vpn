@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>WERK VPN</title>
+        <sparkle:bundleIdentifier>io.github.vicsap.werk-vpn</sparkle:bundleIdentifier>
+        <item>
+            <title>0.24</title>
+            <pubDate>Sun, 20 Dec 2026 16:33:29 +0300</pubDate>
+            <sparkle:channel>test</sparkle:channel>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.24
+
+- Приложение теперь обновляется само
+- Новые версии можно получать раньше других: «Серверы → Получать тестовые версии»
+- Управление VPN из строки меню Mac
+- Автообновление подписок, раздел «Устройства» и журнал
+- Тема Departures с табло вылета
+
+**English:** automatic updates, an optional test channel, menu bar control, automatic subscription refresh, a devices panel, a log and the Departures theme.
+]]></description>
+            <enclosure url="WERK-VPN-0.24.zip" length="34746026" type="application/octet-stream" sparkle:edSignature="vl7wYOITUzTdv9/c3BNaNcrc7uxwO4H1haE95uD9wN4flY4baF68sq6FlHw6lbieJK4vA7RGP2NbUIsPr03WAQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: x4ynJLIJHhmoPxbXsLZvfRkq2l99J+BFZ4/D6i0px2BTld/myTrqfBEwnpSZLMGEkY4/JOsgkRM7v41UeXsSDw==
+length: 1879
+-->
