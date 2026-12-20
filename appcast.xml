@@ -7,7 +7,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.24</title>
             <pubDate>Sun, 20 Dec 2026 16:33:29 +0300</pubDate>
-            <sparkle:channel>test</sparkle:channel>
             <sparkle:version>24</sparkle:version>
             <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -26,6 +25,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x4ynJLIJHhmoPxbXsLZvfRkq2l99J+BFZ4/D6i0px2BTld/myTrqfBEwnpSZLMGEkY4/JOsgkRM7v41UeXsSDw==
-length: 1879
+edSignature: /ZOOvM7FPtbrP46lBIzKwiMZDpiPvspmVgDnVbl53aYb5k7L9x96YG2n+SQXpHxOYs539kmJ9osiVsz5r6W/Bg==
+length: 1827
 -->
