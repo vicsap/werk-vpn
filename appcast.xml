@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>WERK VPN</title>
         <sparkle:bundleIdentifier>io.github.vicsap.werk-vpn</sparkle:bundleIdentifier>
         <item>
+            <title>0.27</title>
+            <pubDate>Tue, 22 Dec 2026 11:52:07 +0300</pubDate>
+            <sparkle:channel>test</sparkle:channel>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.27
+
+- Приложение работает на Mac с Intel и на macOS 13
+- Один и тот же файл подходит для Intel и Apple Silicon
+
+**English:** now runs on Intel Macs and on macOS 13. One download works for both Intel and Apple Silicon.
+]]></description>
+            <enclosure url="WERK-VPN-0.27.zip" length="50217280" type="application/octet-stream" sparkle:edSignature="HZjNsMPEWne1bIyNsSFRtn8BuTKCcxpXOsoTQXJi0S1KgW1kBT1ZCOhF6xoe08jDBEU5PcISCgTpEd2BCFaaDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="WERK%20VPN27-26.delta" sparkle:deltaFrom="26" length="11258586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iOZqum3fKypUgJ4EGXF9Z2zQ8cGhVBdeWdy12J2+sohTuvFUNWYtlESHIyFAGgJGExDQ1s8jmmI1lLwK9myJAQ=="/>
+                <enclosure url="WERK%20VPN27-24.delta" sparkle:deltaFrom="24" length="11283094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YAmCrfzCMxd5XtPqPCJpImn1z+eCsIHpvppUP1IW4/MTYy65318IhOw4X8ZB6VdiqVWSDklLTynnCVVAz20uBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.26</title>
             <pubDate>Tue, 22 Dec 2026 10:41:45 +0300</pubDate>
             <sparkle:version>26</sparkle:version>
@@ -49,6 +69,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: eMwSJkaK/pHGSrwBESw2M9OxDKHDDscwcoc2Z/+nPFgCCrFR0uaMLt97NSN0nUAGy6ZcUxNjGoS9pWf85QdTDA==
-length: 3701
+edSignature: FefH/gi7+tKb6LW76vlnXouj5MirRNB7yLJV78E8G9TJmtCl0bgqSUa/6G7BlFGk16MbCLo/0q1dYsimv5c6CQ==
+length: 5398
 -->
