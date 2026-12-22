@@ -2,7 +2,7 @@
 
 **[Скачать WERK VPN 0.27](https://vicsap.github.io/werk-vpn/WERK-VPN-0.27.zip)** · Mac с Apple Silicon или Intel, macOS 13 или новее
 
-**[Скачать для Windows](https://github.com/vicsap/werk-vpn/releases/tag/windows-0.26)** · тестовая версия, Windows 10 или 11 (x64), как установить — на странице загрузки
+**[Скачать для Windows](https://github.com/vicsap/werk-vpn/releases/tag/windows-0.29)** · тестовая версия, Windows 10 или 11 (x64 и ARM), как установить — на странице загрузки
 
 **[Скачать для Android](https://github.com/vicsap/werk-vpn/releases)** · тестовая версия, Android 8 или новее, как установить — на странице загрузки
 
@@ -24,7 +24,7 @@
 
 ## In English
 
-Windows (10/11, x64): get the test version from its [release page](https://github.com/vicsap/werk-vpn/releases/tag/windows-0.26). Android: get the test APK from the [Releases page](https://github.com/vicsap/werk-vpn/releases). Mac: download the archive above, move WERK VPN to Applications and open it. The app is not notarized by Apple yet, so allow it in System Settings → Privacy & Security → Open Anyway. It updates itself after that. Only apps that respect the system proxy go through the VPN; there is no kill switch yet.
+Windows (10/11, x64 and ARM): get the test version from its [release page](https://github.com/vicsap/werk-vpn/releases/tag/windows-0.29). Android: get the test APK from the [Releases page](https://github.com/vicsap/werk-vpn/releases). Mac: download the archive above, move WERK VPN to Applications and open it. The app is not notarized by Apple yet, so allow it in System Settings → Privacy & Security → Open Anyway. It updates itself after that. Only apps that respect the system proxy go through the VPN; there is no kill switch yet.
 
 ## Используемые программы
 
