@@ -1,6 +1,6 @@
 # WERK VPN для Mac, Windows и Android
 
-**[Скачать WERK VPN 0.26](https://vicsap.github.io/werk-vpn/WERK-VPN-0.26.zip)** · Mac с Apple Silicon, macOS 14 или новее
+**[Скачать WERK VPN 0.27](https://vicsap.github.io/werk-vpn/WERK-VPN-0.27.zip)** · Mac с Apple Silicon или Intel, macOS 13 или новее
 
 **[Скачать для Windows](https://github.com/vicsap/werk-vpn/releases/tag/windows-0.26)** · тестовая версия, Windows 10 или 11 (x64), как установить — на странице загрузки
 
