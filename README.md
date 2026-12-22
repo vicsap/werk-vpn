@@ -1,6 +1,6 @@
 # WERK VPN для Mac и Android
 
-**[Скачать WERK VPN 0.24](https://vicsap.github.io/werk-vpn/WERK-VPN-0.24.zip)** · Mac с Apple Silicon, macOS 14 или новее
+**[Скачать WERK VPN 0.26](https://vicsap.github.io/werk-vpn/WERK-VPN-0.26.zip)** · Mac с Apple Silicon, macOS 14 или новее
 
 **[Скачать для Android](https://github.com/vicsap/werk-vpn/releases)** · тестовая версия, Android 8 или новее, как установить — на странице загрузки
 

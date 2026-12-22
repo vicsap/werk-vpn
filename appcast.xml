@@ -9,7 +9,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.26</title>
             <pubDate>Tue, 22 Dec 2026 10:41:45 +0300</pubDate>
-            <sparkle:channel>test</sparkle:channel>
             <sparkle:version>26</sparkle:version>
             <sparkle:shortVersionString>0.26</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -50,6 +49,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vZYVbtw66+Fi2kPg+BC2kjLtGJqhPuJqSw4HVliXroMOesxulWTZ6YT6RgLhyyPfPZo182ogI/4d2CWF1WgYAw==
-length: 3753
+edSignature: eMwSJkaK/pHGSrwBESw2M9OxDKHDDscwcoc2Z/+nPFgCCrFR0uaMLt97NSN0nUAGy6ZcUxNjGoS9pWf85QdTDA==
+length: 3701
 -->
