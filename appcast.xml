@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>WERK VPN</title>
         <sparkle:bundleIdentifier>io.github.vicsap.werk-vpn</sparkle:bundleIdentifier>
         <item>
+            <title>0.31</title>
+            <pubDate>Mon, 28 Dec 2026 02:06:52 +0300</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.31
+
+- В меню «Темы» появились «Дороги Европы». Всадник едет к замку выбранной страны и меняет маршрут при смене сервера. На карте 39 стран.
+- Флаги стран видны в списках серверов, в подписках, на табло вылетов и в меню macOS.
+- Для маршрутов со стрелкой учитывается страна назначения. Если страна неизвестна, рядом с сервером отображается глобус.
+]]></description>
+            <enclosure url="WERK-VPN-0.31.zip" length="56693195" type="application/octet-stream" sparkle:edSignature="VbQ+kljUG6AFj7Ai9eJvLwTPziSVdnOyX8Qirunfutm1qe6xCypb6DaeMTbjE13b7Di0+DPTUCpy0Hrd4ji4BQ=="/>
+            <sparkle:deltas>
+                <enclosure url="WERK%20VPN31-27.delta" sparkle:deltaFrom="27" length="6517834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/AnCZVMnIgzdQnfA5ybJI3xv1oaDJWsYlPP+a8/WlpShJnhkVT3ogYhGscSZgTMDjCIDOLm/Ll9prQWOvXS+AA=="/>
+                <enclosure url="WERK%20VPN31-26.delta" sparkle:deltaFrom="26" length="17691302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xtgcHCsCbmMt81dp4AA2cljH3hLB46l2r1zBk3wJdq7IdAMP4mRGInqTheqJzrjPHLkOUvsZsOj8bDCIpwGjBA=="/>
+                <enclosure url="WERK%20VPN31-24.delta" sparkle:deltaFrom="24" length="17713682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fa/MZk0SE8469nElC56tgqlaLlSNAnobJCjBXe5d7JLGqWRtiiSQt4nNBxmpsDOKMg3rgosDBi1NeXHURRvmBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27</title>
             <pubDate>Tue, 22 Dec 2026 11:52:07 +0300</pubDate>
             <sparkle:version>27</sparkle:version>
@@ -68,6 +87,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: m3YX3NAczEpviBELswJeRo/62mcCCq2vp5gmCYayU57BviawgZaoys8EpWvApJRiZzY137BMZlt387BmkCS1DQ==
-length: 5346
+edSignature: Cdp+OIi0vIaIl8MthONhG3b6tnHgi+wmTceSdEX5owjQQq5H/kVY7u7ysUf9jT+anKiJGUY/+NaizVqY9UWHAQ==
+length: 7682
 -->
