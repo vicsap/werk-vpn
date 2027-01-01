@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>WERK VPN</title>
         <sparkle:bundleIdentifier>io.github.vicsap.werk-vpn</sparkle:bundleIdentifier>
         <item>
+            <title>0.41</title>
+            <pubDate>Fri, 01 Jan 2027 19:19:52 +0300</pubDate>
+            <sparkle:channel>test</sparkle:channel>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>0.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.41
+
+- **Новая тема «Кто работает»**: карточки, полоски и карта, на которой загорается страна подключения. Она включена по умолчанию. Если вы уже выбирали тему, останется ваша.
+- **Kill Switch.** Если VPN оборвётся, интернет закроется, пока VPN не вернётся или вы сами не нажмёте «Вернуть интернет». По умолчанию выключен.
+- **VPN для всего Mac.** Раньше через VPN шли только программы, которые учитывают системный прокси. Теперь можно пустить весь трафик. При первом включении этого режима или Kill Switch macOS спросит пароль администратора.
+- **«Приложения»**: отметьте программы, которые при обрыве должны ждать VPN. Это новая функция. Настоящий обрыв сети с ней пока не проверялся: если важно, чтобы ничего не ушло мимо VPN, включайте Kill Switch.
+- **«Настройки»** (Cmd+,) и два режима: обычный и Pro. Обычный прячет лишнее, но ничего не выключает. У тех, кто уже пользовался программой, включён Pro.
+- Добавлены темы-приборы и WERK Commander. Темы Ivory и Graphite убраны, вместо них откроется «Кто работает». Свои темы сохранятся.
+- Окошки закрываются щелчком мимо них, окно перетаскивается за верхнюю полосу.
+- Исправлен импорт: неверный DNS в настройках больше не мешает подключению, пароли старых ссылок Shadowsocks читаются верно. Чужие настройки не могут записывать файлы и пускать трафик мимо VPN.
+]]></description>
+            <enclosure url="WERK-VPN-0.41.zip" length="91148332" type="application/octet-stream" sparkle:edSignature="xXwEYG/CplvJSavtQnaBxHySjBK/VA84ludjmyDTd1qdEPBo36/8M2VubuaLt9VDCKyvy5jAv6PSKl1Givi9BQ=="/>
+            <sparkle:deltas>
+                <enclosure url="WERK%20VPN41-31.delta" sparkle:deltaFrom="31" length="32188642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YOFa74XVhFBqJV8YRD04ARkWpxTPefEm3AHhSj+6v8Dg/lTdqho6cgCJTnxsS0Bt6qw5L67B2Y4QpqfNRsiQBQ=="/>
+                <enclosure url="WERK%20VPN41-27.delta" sparkle:deltaFrom="27" length="34380722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="seBlzOx48+S9LpS+xI8L0cTqrd+9L5AlcijHS+2DOkDiwyWURkiRw9m0W5a20VZkKSIXeLutJVrBQzoDvd8xAQ=="/>
+                <enclosure url="WERK%20VPN41-26.delta" sparkle:deltaFrom="26" length="43772026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1GDbv2yCeBk7V9jT75Ya0BXcr5Y/9lHXmCIGmkcGu7xoXnYu2IDsUxMc0eov4TSWAh1uRKldTROiPbET8bW6Bw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.31</title>
             <pubDate>Mon, 28 Dec 2026 02:06:52 +0300</pubDate>
             <sparkle:version>31</sparkle:version>
@@ -87,6 +112,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Cdp+OIi0vIaIl8MthONhG3b6tnHgi+wmTceSdEX5owjQQq5H/kVY7u7ysUf9jT+anKiJGUY/+NaizVqY9UWHAQ==
-length: 7682
+edSignature: bfqE61pq4BLusqD7OsEyhlhPM+YjnqL6uRMyQeC4H3cjVEXipglE9+aBYxoQnYHMCqoVI5p0e9N/iK552lnwAA==
+length: 11697
 -->
