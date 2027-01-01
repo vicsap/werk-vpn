@@ -9,7 +9,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.41</title>
             <pubDate>Fri, 01 Jan 2027 19:19:52 +0300</pubDate>
-            <sparkle:channel>test</sparkle:channel>
             <sparkle:version>41</sparkle:version>
             <sparkle:shortVersionString>0.41</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
@@ -112,6 +111,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bfqE61pq4BLusqD7OsEyhlhPM+YjnqL6uRMyQeC4H3cjVEXipglE9+aBYxoQnYHMCqoVI5p0e9N/iK552lnwAA==
-length: 11697
+edSignature: 1azr0cn4vgOMB1kjji9XvvqJX5SkNlu0Yqz8jK9TWE0xE/Ic5b9zlbLt+JlCbtyqqVZvCIeyQKVUnC1M45/5Aw==
+length: 11645
 -->
