@@ -28,23 +28,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="WERK%20VPN41-31.delta" sparkle:deltaFrom="31" length="32188642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YOFa74XVhFBqJV8YRD04ARkWpxTPefEm3AHhSj+6v8Dg/lTdqho6cgCJTnxsS0Bt6qw5L67B2Y4QpqfNRsiQBQ=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>0.31</title>
-            <pubDate>Mon, 28 Dec 2026 02:06:52 +0300</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.31
-
-- В меню «Темы» появились «Дороги Европы». Всадник едет к замку выбранной страны и меняет маршрут при смене сервера. На карте 39 стран.
-- Флаги стран видны в списках серверов, в подписках, на табло вылетов и в меню macOS.
-- Для маршрутов со стрелкой учитывается страна назначения. Если страна неизвестна, рядом с сервером отображается глобус.
-]]></description>
-            <enclosure url="WERK-VPN-0.31.zip" length="56693195" type="application/octet-stream" sparkle:edSignature="VbQ+kljUG6AFj7Ai9eJvLwTPziSVdnOyX8Qirunfutm1qe6xCypb6DaeMTbjE13b7Di0+DPTUCpy0Hrd4ji4BQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vibGnH39URgWn7veHVxoWJwUCZnixiZORhKF9d8UuhstA74zmaqw9QCC4c93TzxQI5XvA/DolwThpQ/EMnfLBg==
-length: 5040
+edSignature: Jmi8vnUJB7joIA5MLh2tjkuU2CxfBKw5ZFoC17YrwGu8tYhINkc1CF0Neb2MIJCQuStL3lmB9CTWUFkpIdRHDQ==
+length: 3794
 -->
