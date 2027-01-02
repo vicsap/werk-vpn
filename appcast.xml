@@ -7,12 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>WERK VPN</title>
         <sparkle:bundleIdentifier>io.github.vicsap.werk-vpn</sparkle:bundleIdentifier>
         <item>
-            <title>0.41</title>
-            <pubDate>Fri, 01 Jan 2027 19:19:52 +0300</pubDate>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>0.41</sparkle:shortVersionString>
+            <title>0.42</title>
+            <pubDate>Sat, 02 Jan 2027 15:14:22 +0300</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.42</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.41
+            <description sparkle:format="markdown"><![CDATA[## WERK VPN 0.42
+
+- **Исправлено: «Вернуть интернет».** Если Kill Switch закрывал интернет, потому что перестал отвечать выбранный вручную сервер, кнопка не срабатывала. Теперь она возвращает интернет. То же исправлено при выключении Kill Switch.
+
+Что появилось в 0.41:
 
 - **Новая тема «Кто работает»**: карточки, полоски и карта, на которой загорается страна подключения. Она включена по умолчанию. Если вы уже выбирали тему, останется ваша.
 - **Kill Switch.** Если VPN оборвётся, интернет закроется, пока VPN не вернётся или вы сами не нажмёте «Вернуть интернет». По умолчанию выключен.
@@ -23,14 +27,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Окошки закрываются щелчком мимо них, окно перетаскивается за верхнюю полосу.
 - Исправлен импорт: неверный DNS в настройках больше не мешает подключению, пароли старых ссылок Shadowsocks читаются верно. Чужие настройки не могут записывать файлы и пускать трафик мимо VPN.
 ]]></description>
-            <enclosure url="WERK-VPN-0.41.zip" length="91148332" type="application/octet-stream" sparkle:edSignature="xXwEYG/CplvJSavtQnaBxHySjBK/VA84ludjmyDTd1qdEPBo36/8M2VubuaLt9VDCKyvy5jAv6PSKl1Givi9BQ=="/>
+            <enclosure url="WERK-VPN-0.42.zip" length="91148536" type="application/octet-stream" sparkle:edSignature="LxezYsrmPKAcQy7zEHud+PfQxhRUKEh8fAEAyg7jVm8jODmH5+39Y28hBWi10dHGrsMcZWQZXe73GmXPTXHvDA=="/>
             <sparkle:deltas>
-                <enclosure url="WERK%20VPN41-31.delta" sparkle:deltaFrom="31" length="32188642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YOFa74XVhFBqJV8YRD04ARkWpxTPefEm3AHhSj+6v8Dg/lTdqho6cgCJTnxsS0Bt6qw5L67B2Y4QpqfNRsiQBQ=="/>
+                <enclosure url="WERK%20VPN42-41.delta" sparkle:deltaFrom="41" length="9594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s/peRPLbsbHU5YQJ/mkpjywzkAL9/v/kZbW2OfxV7EyHnslqh7Dw8+smfM07rc6expuNmJnN0AxpSnp6Bn0WCQ=="/>
+                <enclosure url="WERK%20VPN42-31.delta" sparkle:deltaFrom="31" length="32197446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941936" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HG8sSvE8IXAQuSI0oBt3L2jZU1dQaRfSwWPe7hpeBi09010bEeLPSXdboAm4sV4UsluQz0e96mOuD9V0lw64Bg=="/>
             </sparkle:deltas>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Jmi8vnUJB7joIA5MLh2tjkuU2CxfBKw5ZFoC17YrwGu8tYhINkc1CF0Neb2MIJCQuStL3lmB9CTWUFkpIdRHDQ==
-length: 3794
+edSignature: Um1vT+3lXdt4LZKWuBmTKcGZN+q4lI1nlSgF3WtZ3qGiuHEb+e9T/cKA78B+vfQYMWDhsBVf1asGtGFr1e4GDw==
+length: 4567
 -->
